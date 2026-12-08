@@ -5,7 +5,7 @@ Aqui serão disponibilizados os enunciados das fichas de trabalho, projetos e ma
 
 ---
 
-## 📂 Enunciados Disponíveis
+## Enunciados Disponíveis
 * **[Exercício 2 – Ficha de Trabalho 2](./Exercício_2.pdf)**
 
 ---
