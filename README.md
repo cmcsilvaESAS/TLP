@@ -1,4 +1,4 @@
-# 💻 TLP — Programação em C#
+# Programação em C#
 
 Bem-vindos ao repositório oficial da disciplina de **Tecnologias e Linguagens de Programação (TLP)**. 
 Aqui serão disponibilizados os enunciados das fichas de trabalho, projetos e materiais de apoio ao longo do ano letivo.
@@ -6,7 +6,7 @@ Aqui serão disponibilizados os enunciados das fichas de trabalho, projetos e ma
 ---
 
 ## 📂 Enunciados Disponíveis
-* **[Exercício 2 – Ficha de Trabalho 2](./Exercício%202.pdf)**
+* **[Exercício 2 – Ficha de Trabalho 2](./Exercício_2.pdf)**
 
 ---
 
@@ -32,6 +32,6 @@ Para resolveres e entregares os exercícios desta disciplina, segue estes passos
 
 ---
 
-## ⚠️ Regras Importantes
+# Regras Importantes
 * **Computadores partilhados da escola:** No final de cada aula, faz sempre **Sign out** no GitHub Desktop (**File** → **Options** → **Accounts** → **Sign out**) para que o colega do turno seguinte não publique código na tua conta.
 * **Organização:** Cria uma pasta ou projeto separado para cada ficha de trabalho.
